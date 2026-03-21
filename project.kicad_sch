@@ -3884,15 +3884,41 @@
 		)
 		(uuid "3361fd6a-10c6-4996-832a-7224d5bc0175")
 	)
+	(rectangle
+		(start 22.86 22.86)
+		(end 162.56 195.58)
+		(stroke
+			(width 0)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "ecca23e9-2209-4c52-a4e5-465177d6ccde")
+	)
 	(text "Power management"
 		(exclude_from_sim no)
-		(at 176.784 18.034 0)
+		(at 180.34 17.272 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1.778 1.778)
+				(thickness 0.3556)
+				(bold yes)
 			)
 		)
 		(uuid "8383fe62-1824-45ee-9aff-5f776e93a362")
+	)
+	(text "Microcontroller"
+		(exclude_from_sim no)
+		(at 32.766 20.828 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(thickness 0.3556)
+				(bold yes)
+			)
+		)
+		(uuid "a03a470d-8254-4a30-a8ac-c6684ba6e4c9")
 	)
 	(junction
 		(at 194.31 41.91)
@@ -4083,6 +4109,10 @@
 	(no_connect
 		(at 77.47 96.52)
 		(uuid "1042c5e0-0c7a-4e4f-be21-b8573e202ace")
+	)
+	(no_connect
+		(at 113.03 38.1)
+		(uuid "10540a89-a517-462f-953d-903a76db4e87")
 	)
 	(no_connect
 		(at 128.27 116.84)
@@ -4279,10 +4309,6 @@
 	(no_connect
 		(at 77.47 149.86)
 		(uuid "a3a227ec-366d-4418-a2c8-19e9d88f5e6c")
-	)
-	(no_connect
-		(at 113.03 38.1)
-		(uuid "aa019b0b-e4b3-4727-8833-d4263d5bfb53")
 	)
 	(no_connect
 		(at 128.27 124.46)
@@ -5740,7 +5766,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
 			(at 195.2752 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -5822,7 +5848,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Battery:BatteryHolder_Bulgin_BX0034_1xAAA"
 			(at 214.63 75.946 90)
 			(hide yes)
 			(show_name no)
@@ -6092,7 +6118,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
 			(at 225.7552 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -6248,7 +6274,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Button_Switch_SMD:SW_Push_1P1T_NO_CK_KMR2"
 			(at 49.53 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -6486,7 +6512,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector:FanPinHeader_1x04_P2.54mm_Vertical"
 			(at 146.05 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -6571,7 +6597,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Button_Switch_SMD:SW_Push_1P1T_NO_CK_KMR2"
 			(at 49.53 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -6808,7 +6834,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
 			(at 176.2252 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -6890,7 +6916,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "OptoDevice:R_LDR_4.9x4.2mm_P2.54mm_Vertical"
 			(at 56.642 57.15 90)
 			(hide yes)
 			(show_name no)
@@ -7125,7 +7151,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Crystal:Crystal_SMD_0603-4Pin_6.0x3.5mm"
 			(at 49.53 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -7235,7 +7261,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
 			(at 186.3852 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -7396,7 +7422,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
 			(at 205.4352 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -7555,7 +7581,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
 			(at 215.5952 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -7637,7 +7663,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
 			(at 244.8052 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -7719,7 +7745,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
 			(at 234.6452 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -7801,7 +7827,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
 			(at 56.8452 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -7883,7 +7909,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "OptoDevice:R_LDR_4.9x4.2mm_P2.54mm_Vertical"
 			(at 59.182 43.18 90)
 			(hide yes)
 			(show_name no)
@@ -7965,7 +7991,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
 			(at 41.6052 87.63 0)
 			(hide yes)
 			(show_name no)

@@ -8,7 +8,7 @@
 		(title "Lab 1")
 		(date "2026-03-21")
 		(rev "0.1")
-		(company "Platosauruses")
+		(company "Студенти групи №7 (платозаври)")
 	)
 	(lib_symbols
 		(symbol "Connector_Generic:Conn_01x04"
